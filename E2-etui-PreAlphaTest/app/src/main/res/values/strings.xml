@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">E2 Core</string>
+    <string name="accessibility_service_desc">用于在你主动下达跨应用操作指令时读取当前屏幕控件结构并辅助点击、输入与滑动。E2 Core 遵循纯本地架构，平时后台零采集；遇到密码输入框或支付收银台将自动熔断暂停，保障隐私与资金安全。</string>
+</resources>

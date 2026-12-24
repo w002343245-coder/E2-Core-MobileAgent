@@ -1,0 +1,7 @@
+<!-- GPT-6.3 ASTRA [E2-V2-WORKSPACE]
+Module: Workspace
+Purpose: FileProvider private task area
+Change: Added -->
+<paths>
+    <files-path name="tasks" path="workspace/tasks/" />
+</paths>
